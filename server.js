@@ -1,5 +1,5 @@
 "use strict";
-/* Anuncios Fácil — anuncios clasificados sencillos, tipo la vieja
+/* Anuncio Fácil — anuncios clasificados sencillos, tipo la vieja
    Segunda Mano: publicar con foto, precio y teléfono, y listo.
    Node.js puro (sin dependencias): http + node:sqlite. Sin cuentas
    ni contraseñas: el teléfono del anuncio es la llave para borrarlo. */
@@ -10,7 +10,7 @@ const crypto = require("crypto");
 const { DatabaseSync } = require("node:sqlite");
 
 /* ===== Nombre de la app (provisional: renombrar AQUÍ y en public/index.html) ===== */
-const APP_NAME = "Anuncios Fácil";
+const APP_NAME = "Anuncio Fácil";
 
 const PORT = process.env.PORT || 8093;
 const ROOT = __dirname;
