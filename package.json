@@ -1,0 +1,1 @@
+{"description":"Anuncios Fácil — anuncios clasificados sencillos (publicar con foto, precio y teléfono). Servidor Node sin dependencias + página web.","engines":{"node":">=22.5"},"main":"server.js","name":"anuncios-facil","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}
