@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Nombre de la app (provisional): renombrar AQUÍ y en server.js (APP_NAME) -->
-<title>Anuncios Fácil</title>
+<title>Anuncio Fácil</title>
 <style>
   :root{
     --teal:#00A19A; --teal-dark:#007d77; --coral:#FF6B57; --coral-dark:#e04a36;
@@ -246,7 +246,7 @@ async function verDetalle(id){
     (a.descripcion ? '<div class="desc">'+esc(a.descripcion)+'</div>' : "") +
     '<a class="btn btn-teal" href="tel:+52'+tel+'">📞 Llamar</a>' +
     '<a class="btn btn-wa" target="_blank" rel="noopener" href="https://wa.me/52'+tel+
-      '?text=' + encodeURIComponent("Hola, vi tu anuncio «"+a.titulo+"» en Anuncios Fácil. ¿Sigue disponible?") +
+      '?text=' + encodeURIComponent("Hola, vi tu anuncio «"+a.titulo+"» en Anuncio Fácil. ¿Sigue disponible?") +
       '">💬 WhatsApp</a>';
   vista("detalle");
 }
