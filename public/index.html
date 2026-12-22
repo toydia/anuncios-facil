@@ -27,11 +27,11 @@
   .btn-coral:active{background:var(--coral-dark)}
   .btn-ghost{background:#fff; color:var(--teal-dark); border:2px solid var(--teal)}
   /* buscador */
-  .busca{display:flex; gap:8px; margin:6px 0 12px}
-  .busca input{flex:1; font:inherit; font-size:20px; padding:15px;
+  .busca{display:flex; flex-wrap:wrap; gap:8px; margin:6px 0 12px}
+  .busca input{flex:1 1 100%; font:inherit; font-size:20px; padding:15px;
     border:2px solid var(--teal); border-radius:14px; min-width:0}
   .busca button{background:var(--teal); color:#fff; font-weight:700;
-    padding:0 22px; font-size:20px}
+    padding:13px 10px; font-size:19px; flex:1}
   /* categorías */
   .chips{display:flex; gap:8px; overflow-x:auto; padding:4px 0 12px;
     scrollbar-width:none}
@@ -90,11 +90,11 @@
   /* barra inferior */
   nav{position:fixed; left:0; right:0; bottom:0; background:#fff;
     border-top:2px solid var(--line); display:flex; z-index:6}
-  nav button{flex:1; background:none; padding:10px 4px 12px; font-size:16px;
-    font-weight:700; color:var(--muted); border-radius:0; line-height:1.15}
+  nav button{flex:1; background:none; padding:9px 2px 11px; font-size:14px;
+    font-weight:700; color:var(--muted); border-radius:0; line-height:1.12; min-width:0}
   nav button.on{color:var(--teal-dark)}
-  nav button .ico{display:block; font-size:24px; line-height:1.1}
-  #nav-publicar{font-size:15px}
+  nav button .ico{display:block; font-size:22px; line-height:1.1}
+  #nav-publicar{font-size:13px}
   h2.tit{font-size:25px; margin:8px 0 4px}
   .oculto{display:none !important}
 </style>
