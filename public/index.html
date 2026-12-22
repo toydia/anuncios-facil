@@ -107,6 +107,7 @@
     <div class="busca">
       <input id="q" type="search" placeholder="¿Qué buscas?" enterkeyhint="search">
       <button id="btn-buscar" type="button">Buscar</button>
+      <button id="btn-refresh" type="button">↻ Actualizar</button>
     </div>
     <div class="chips" id="chips"></div>
     <div class="grid" id="grid"></div>
@@ -344,6 +345,7 @@ $("f-categoria").innerHTML = CATEGORIAS.map(c =>
 const telGuardado = localStorage.getItem("af_telefono") || "";
 if (telGuardado) { $("f-telefono").value = telGuardado; $("m-telefono").value = telGuardado; }
 $("btn-buscar").onclick = cargar;
+$("btn-refresh").onclick = cargar;
 $("q").addEventListener("keydown", e => { if (e.key === "Enter") cargar(); });
 $("btn-volver").onclick = () => vista("inicio");
 $("nav-inicio").onclick = () => { vista("inicio"); cargar(); };
